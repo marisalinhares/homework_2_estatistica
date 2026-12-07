@@ -17,10 +17,10 @@ O trabalho aplica conceitos de probabilidade discreta e contínua, estimação d
 
 | Integrante | Matrícula | Contribuições no Trabalho |
 | :--- | :---: | :--- |
-| **Marisa de Fátima Girão Linhares** | `581121` | Participação na estruturação do trabalho, desenvolvimento teórico/computacional e organização do repositório e relatório. |
-| **Moisés Barbosa Miranda de Carvalho** | `582969` | Resolução teórica, implementação em R (`questao4.R`), geração/exportação das figuras e redação da **Questão 4** (amostragem emparelhada de $X$ e $T$, correlação de Pearson, regressão linear simples por OLS e análise de resíduos). |
-| **Fernanda Silveira Reis** | `582795` | Participação na resolução das questões, revisão técnica do relatório e validação dos resultados. |
-| **Vítor Policarpo Caetano** | `579540` | Participação na resolução das questões, implementação/conferência em R e revisão do material entregue. |
+| **Marisa de Fátima Girão Linhares** | `581121` | Participação na resolução das questões, principalmente a 1, organização do repositório e relatório e validação dos resultados. |
+| **Moisés Barbosa Miranda de Carvalho** | `582969` | Participação na resolução das questões, principalmente a 4, organização do repositório e validação dos resultados. |
+| **Fernanda Silveira Reis** | `582795` | Participação na resolução das questões, principalmente a 3, organização do relatório e repositório e validação dos resultados. |
+| **Vítor Policarpo Caetano** | `579540` | Participação na resolução das questões, principalmente a 2, organização do relatório e repositório e validação dos resultados. |
 
 *(Nota: Conforme as diretrizes da disciplina, todos os integrantes da equipe estão aptos a explicar e justificar os métodos, cálculos, códigos em R e interpretações apresentados.)*
 
