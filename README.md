@@ -17,7 +17,7 @@ O trabalho aplica conceitos de probabilidade discreta e contínua, estimação d
 
 | Integrante | Matrícula | Contribuições no Trabalho |
 | :--- | :---: | :--- |
-| **Marisa de Fátima Girão Linhares** | `581121` | Participação na resolução das questões, principalmente a 1, organização do repositório e relatório e validação dos resultados. |
+| **Marisa de Fátima Girão Linhares** | `581121` | Estruturação do trabalho, participação na resolução das questões, principalmente a 1, organização do repositório e relatório e validação dos resultados. |
 | **Moisés Barbosa Miranda de Carvalho** | `582969` | Participação na resolução das questões, principalmente a 4, organização do repositório e validação dos resultados. |
 | **Fernanda Silveira Reis** | `582795` | Participação na resolução das questões, principalmente a 3, organização do relatório e repositório e validação dos resultados. |
 | **Vítor Policarpo Caetano** | `579540` | Participação na resolução das questões, principalmente a 2, organização do relatório e repositório e validação dos resultados. |
